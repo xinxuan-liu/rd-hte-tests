@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.DS_Store
+Rplots.pdf
+*.log
+*.aux
+slurm-*.out
+# third-party code and data, see the README files
+simulations/hsu_shen/vendor/
+application/data/
